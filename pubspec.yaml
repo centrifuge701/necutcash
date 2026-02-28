@@ -1,0 +1,69 @@
+name: necutcash
+description: "네컷캐시 - 하루 네 번 일상을 기록하는 습관 다이어리"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # 상태관리
+  provider: 6.1.5+1
+
+  # 로컬 저장소
+  shared_preferences: 2.5.3
+  hive: 2.2.3
+  hive_flutter: 1.1.0
+
+  # HTTP 통신
+  http: 1.5.0
+
+  # 유틸리티
+  intl: 0.19.0
+  uuid: 4.5.1
+  path_provider: 2.1.5
+  path: 1.9.1
+
+  # UI 관련
+  shimmer: 3.0.0
+  percent_indicator: 4.2.3
+
+  # 패키지 정보
+  package_info_plus: 8.3.0
+  url_launcher: 6.3.1
+
+  # 권한 관리
+  permission_handler: 11.3.1
+
+  # 카메라 (네이티브 카메라만 사용)
+  image_picker: 1.1.2
+
+  # 이미지 처리 (압축, EXIF 제거)
+  flutter_image_compress: 2.3.0
+  image: 4.3.0
+
+  # 광고 (AdMob)
+  google_mobile_ads: 5.3.1
+
+  # 네트워크 이미지 캐싱
+  cached_network_image: 3.4.1
+
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  hive_generator: 2.0.1
+  build_runner: 2.4.13
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+    - assets/icons/
+    - assets/animations/

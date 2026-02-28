@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 네컷캐시 네트워크 보안 설정 -->
+<!-- HTTPS만 허용, 광고 네트워크 도메인 예외 처리 -->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="false">
+        <trust-anchors>
+            <certificates src="system" />
+        </trust-anchors>
+    </base-config>
+
+    <!-- AdMob/광고 네트워크는 HTTPS 필요 (예외 없음) -->
+    <!-- Firebase도 HTTPS만 사용하므로 추가 설정 불필요 -->
+
+    <!-- 개발 환경: 로컬 Firebase 에뮬레이터 허용 (배포 시 제거) -->
+    <!-- <domain-config cleartextTrafficPermitted="true">
+        <domain includeSubdomains="true">10.0.2.2</domain>
+        <domain includeSubdomains="true">localhost</domain>
+    </domain-config> -->
+</network-security-config>
